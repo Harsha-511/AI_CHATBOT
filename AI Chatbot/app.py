@@ -6,7 +6,7 @@ import time
 app = Flask(__name__)
 
 # GenAI client
-client = genai.Client(api_key="AIzaSyCgcHkn9oOdcIkKYZLJyVdCbruAg85Ckmg")
+client = genai.Client(api_key="Your_API_Key")
 
 # Conversation history
 conversation_history = []
